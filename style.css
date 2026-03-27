@@ -1,0 +1,368 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: white;
+    scroll-behavior: smooth;
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #ffffff;
+    width: 100%;
+    position: fixed; /* stays at top */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* NAV CONTAINER */
+.nav-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #581c87;
+}
+
+/* RIGHT SIDE NAVIGATION (links + button) */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* space between links and button */
+}
+
+/* LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #581c87;
+}
+
+/* APPLY BUTTON */
+.nav-btn {
+    background: #581c87;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #7c3aed;
+}
+
+
+/* HERO */
+.hero {
+    background:linear-gradient(to right, #1e3a8a, #581c87, #312e81);
+    color: white;;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: orange;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+}
+/*Innovation  section*/
+.innovation{
+    background-color: aliceblue;
+    height: 15em;
+    padding: 5em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* LEFT */
+.innovation-text {
+    flex: 1;
+    padding: 5em 5em 5em 6em;
+}
+
+.innovation-text h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color:rgba(35, 8, 238, 0.5);
+}
+
+.innovation-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color:rgba(19, 53, 120, 0.5);
+
+}
+
+/* RIGHT */
+.innovation-image {
+    flex: 1;
+    text-align: center;
+}
+
+.innovation-image img {
+    width: 100%;
+    max-width: 450px;
+    height: 400px;
+}
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.text {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.about-section{
+background: #0f2027; 
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #1c2e3a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-size: 16px;
+    color: rgb(50, 154, 198);
+
+}
+.card p{
+    font-size: 14px;
+}
+
+
+
+/* CONTAINER */
+.form-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* LEFT SIDE */
+.form-left {
+    flex: 1;
+}
+
+/* Countdown Timer */
+.countdown {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 5em
+}
+
+.time-box {
+    text-align: center;
+}
+
+/* White box */
+.flip {
+    background: white;
+    color: #111;
+    font-size: 28px;
+    font-weight: bold;
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    position: relative;
+    perspective: 1000px;
+}
+
+/* Label */
+.time-box small {
+    color: rgb(12, 7, 66);
+    display: block;
+    margin-top: 5px;
+}
+
+/* Flip animation */
+.flip.animate {
+    animation: flipAnim 0.6s ease;
+}
+
+@keyframes flipAnim {
+    0% {
+        transform: rotateX(0);
+    }
+    50% {
+        transform: rotateX(90deg);
+    }
+    100% {
+        transform: rotateX(0);
+    }
+}
+
+.form-left h1 {
+    color: #0f2027;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.form-left p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* RIGHT SIDE */
+.form-right {
+    flex: 1;
+}
+
+/* FORM STYLING */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background: #1c2e3a;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+input, textarea {
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    background: #eaeced;
+    color: rgb(16, 12, 66);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+
+button {
+    background: orange;
+    padding: 15px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 10px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: #ff9800;
+}
+
+button i {
+    margin-left: 8px; /* spacing for the plane icon */
+}
+
+
+
+/* FAQ */
+#faq{
+    background:linear-gradient(to right, #1e3a8a, #581c87, #312e81);
+}
+.faq-container {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ccc;
+}
+
+.faq-question {
+    cursor: pointer;
+    padding: 15px;
+    font-weight: bold;
+    position: relative;
+}
+
+.faq-question::after {
+    content: "+";
+    position: absolute;
+    right: 20px;
+}
+
+.faq-question.active::after {
+    content: "−";
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    padding: 0 15px;
+}
